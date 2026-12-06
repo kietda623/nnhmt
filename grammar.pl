@@ -19,7 +19,6 @@ vp(VP) -->
 vp_core(VP) -->
     vp_parts(Parts), { VP =.. [vp|Parts] }.
 
-% Verb class determines which complement the VP must consume.
 vp_parts(Parts) -->
     verb_adverb(Adverbs, AdverbClass), verb_negation(Negations),
     v(v(Word), Frame),
